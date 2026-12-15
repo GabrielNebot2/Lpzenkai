@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zenkai Fight Club</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth;scroll-snap-type:y mandatory}
+.logo{display:flex;align-items:center;gap:12px;font-family:Oswald,sans-serif;font-size:24px;font-weight:700;letter-spacing:1px}
+.logo img{height:52px;width:auto;display:block;transition:transform .4s}
+.logo:hover img{transform:rotate(-8deg) scale(1.08)}
+.top{position:fixed;left:0;right:0;top:0;z-index:50;background:rgba(14,14,16,.85);backdrop-filter:blur(8px);border-bottom:1px solid #26262c}
+.top-in{max-width:1200px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.btn{display:inline-block;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(214,40,40,.45)}
+.btn:active{transform:translateY(0)}
+.pulse{animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(214,40,40,.6)}70%{box-shadow:0 0 0 16px rgba(214,40,40,0)}100%{box-shadow:0 0 0 0 rgba(214,40,40,0)}}
+.card{transition:transform .3s,box-shadow .3s,outline-color .3s;outline:2px solid transparent}
+.card:hover{transform:translateY(-8px);box-shadow:0 14px 30px rgba(0,0,0,.5);outline-color:#D62828}
+.ph{transition:transform .5s}
+.ph:hover{transform:scale(1.02)}
+.hero-in{animation:up .9s ease both}
+.hero-in:nth-child(2){animation-delay:.15s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.js .reveal.show{opacity:1;transform:none}
+.zap{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.5);transition:transform .2s}
+.zap:hover{transform:scale(1.1)}
+input:focus{outline:2px solid #D62828;border-color:#D62828}
+.snap{min-height:100vh;min-height:100svh;box-sizing:border-box;padding:96px 0 40px;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start;scroll-snap-stop:always}
+.wrap{width:100%;box-sizing:border-box;max-width:1200px;margin:0 auto;padding:0 32px}
+@media (max-width:800px){html{scroll-snap-type:y proximity}.snap{justify-content:flex-start;padding-top:92px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
+a{color:#FF6B6B}a:hover{color:#fff}
+.ph{background:#1E1E22;border:2px dashed #55555F;color:#A8A8B0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;padding:16px;box-sizing:border-box}
+</style>
+</head>
+<body>
+<div style="width:100%;background:#0E0E10;color:#F2F2F2;font-family:Inter,Arial,sans-serif;line-height:1.55">
+
+<header class="top"><div class="top-in">
+<div class="logo"><img src="logo.svg" alt="Logo Zenkai Fight Club"><span>ZENKAI FIGHT CLUB</span></div>
+<a class="btn" href="#contato" style="color:#fff;background:#D62828;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:600">Aula experimental</a>
+</div></header>
+
+<section class="snap" id="contato"><div class="wrap reveal" style="display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
+<div class="hero-in" style="flex:1 1 420px;display:flex;flex-direction:column;gap:20px;justify-content:center">
+<h1 style="margin:0;font-family:Oswald,sans-serif;font-size:56px;line-height:1.05;font-weight:700">VENHA TREINAR JIU-JITSU EM [CIDADE]</h1>
+<p style="margin:0;font-size:18px;color:#C9C9D0">Aula experimental gratuita. Turmas para iniciantes, sem exigir condicionamento prévio.</p>
+<div style="background:#18181C;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:14px">
+<label style="font-size:14px;font-weight:600" for="nome">Seu nome</label>
+<input id="nome" type="text" style="height:48px;border-radius:6px;border:1px solid #55555F;background:#0E0E10;color:#fff;padding:0 14px;font-size:16px">
+<label style="font-size:14px;font-weight:600" for="tel">WhatsApp</label>
+<input id="tel" type="tel" style="height:48px;border-radius:6px;border:1px solid #55555F;background:#0E0E10;color:#fff;padding:0 14px;font-size:16px">
+<button class="btn pulse" style="height:52px;border:0;border-radius:6px;background:#D62828;color:#fff;font-size:17px;font-weight:600;cursor:pointer">Quero minha aula grátis</button>
+<a href="https://wa.me/55[DDD][NUMERO]" style="text-align:center;font-size:15px">ou chame direto no WhatsApp</a>
+</div>
+</div>
+<div class="ph hero-in" style="flex:1 1 420px;min-height:480px;border-radius:10px">[FOTO DA ACADEMIA: tatame com alunos treinando]</div>
+</div></section>
+
+<section class="snap" style="background:#18181C"><div class="wrap reveal">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div class="ph" style="flex:1 1 380px;min-height:320px;border-radius:10px">[FOTO DO ESPAÇO / TREINO]</div>
+<div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:40px;font-weight:700">SOBRE A ACADEMIA</h2>
+<p style="margin:0;color:#C9C9D0">[Texto curto sobre a história da escola, há quantos anos existe e a proposta de ensino. Equipe/linhagem à qual é filiada.]</p>
+<p style="margin:0;color:#C9C9D0">[Diferenciais: ambiente, metodologia, turmas para todos os níveis, público atendido.]</p>
+</div>
+</div>
+</div></section>
+
+<section class="snap"><div class="wrap reveal">
+<h2 style="margin:0 0 32px;font-family:Oswald,sans-serif;font-size:40px;font-weight:700">NOSSA EQUIPE</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<div class="card" style="background:#18181C;border-radius:10px;overflow:hidden">
+<div class="ph" style="height:260px;border-radius:0">[FOTO PROFESSOR]</div>
+<div style="padding:20px"><div style="font-family:Oswald,sans-serif;font-size:22px">[NOME DO PROFESSOR]</div><div style="color:#FF6B6B;font-size:14px;font-weight:600">Faixa [COR]</div><p style="margin:8px 0 0;color:#C9C9D0;font-size:15px">Treina há [XX] anos e ensina há [XX]. [Principal título ou conquista.]</p></div>
+</div>
+<div class="card" style="background:#18181C;border-radius:10px;overflow:hidden">
+<div class="ph" style="height:260px;border-radius:0">[FOTO PROFESSOR]</div>
+<div style="padding:20px"><div style="font-family:Oswald,sans-serif;font-size:22px">[NOME DO PROFESSOR]</div><div style="color:#FF6B6B;font-size:14px;font-weight:600">Faixa [COR]</div><p style="margin:8px 0 0;color:#C9C9D0;font-size:15px">Treina há [XX] anos e ensina há [XX]. [Principal título ou conquista.]</p></div>
+</div>
+<div class="card" style="background:#18181C;border-radius:10px;overflow:hidden">
+<div class="ph" style="height:260px;border-radius:0">[FOTO PROFESSOR]</div>
+<div style="padding:20px"><div style="font-family:Oswald,sans-serif;font-size:22px">[NOME DO PROFESSOR]</div><div style="color:#FF6B6B;font-size:14px;font-weight:600">Faixa [COR]</div><p style="margin:8px 0 0;color:#C9C9D0;font-size:15px">Treina há [XX] anos e ensina há [XX]. [Principal título ou conquista.]</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="snap" style="background:#18181C"><div class="wrap reveal">
+<div style="max-width:1200px;margin:0 auto">
+<h2 style="margin:0 0 32px;font-family:Oswald,sans-serif;font-size:40px;font-weight:700">O QUE DIZEM OS ALUNOS</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<div class="card" style="background:#0E0E10;border-radius:10px;padding:24px"><p style="margin:0 0 16px;color:#C9C9D0">“[Depoimento do aluno em 2 ou 3 frases.]”</p><div style="font-weight:600">[Nome do aluno]</div><div style="color:#A8A8B0;font-size:14px">Treina há [X] anos</div></div>
+<div class="card" style="background:#0E0E10;border-radius:10px;padding:24px"><p style="margin:0 0 16px;color:#C9C9D0">“[Depoimento do aluno em 2 ou 3 frases.]”</p><div style="font-weight:600">[Nome do aluno]</div><div style="color:#A8A8B0;font-size:14px">Treina há [X] anos</div></div>
+<div class="card" style="background:#0E0E10;border-radius:10px;padding:24px"><p style="margin:0 0 16px;color:#C9C9D0">“[Depoimento do aluno em 2 ou 3 frases.]”</p><div style="font-weight:600">[Nome do aluno]</div><div style="color:#A8A8B0;font-size:14px">Treina há [X] anos</div></div>
+</div>
+</div>
+</div></section>
+
+<section class="snap"><div class="wrap reveal" style="display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
+<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:14px">
+<h2 style="margin:0;font-family:Oswald,sans-serif;font-size:40px;font-weight:700">ONDE ESTAMOS</h2>
+<p style="margin:0;color:#C9C9D0">[Rua, número, bairro, cidade, CEP]</p>
+<a href="https://maps.google.com/?q=[ENDERECO]" style="font-weight:600">Abrir no Google Maps</a>
+<p style="margin:0;color:#C9C9D0">Aulas: [dias e horários]<br>[Estacionamento / referência]</p>
+</div>
+<div class="ph" style="flex:2 1 460px;min-height:340px;border-radius:10px">[MAPA INTERATIVO DO GOOGLE MAPS]</div>
+</div></section>
+
+<footer class="snap" style="background:#D62828;text-align:center"><div class="wrap reveal">
+<h2 style="margin:0 0 20px;font-family:Oswald,sans-serif;font-size:36px;font-weight:700;color:#fff">SUA PRIMEIRA AULA É POR NOSSA CONTA</h2>
+<a class="btn" href="https://wa.me/55[DDD][NUMERO]" style="display:inline-block;background:#fff;color:#0E0E10;padding:16px 32px;border-radius:6px;text-decoration:none;font-weight:600;font-size:17px">Chamar no WhatsApp</a>
+</div></footer>
+
+</div>
+<a class="zap" href="https://wa.me/55[DDD][NUMERO]" aria-label="Chamar no WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
